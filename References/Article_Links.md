@@ -4,10 +4,14 @@
 
 ## リンク一覧
 
-<!-- Pushbulletで2026-11-06（日本時間）に受信したXリンク。取得結果は0件。古い対象リンクは今回の結果に置き換え。 -->
+<!-- Pushbulletで2026-11-16（日本時間）に受信したXリンク。レポート反映済み。 -->
 
-（該当なし — 2026-11-06に受信したXリンクは0件）
-
+- 受信: 2026-11-16 05:17 JST — [MiniMax H3-Image GGUFとstable-diffusion.cpp](https://x.com/mapte_fireball/status/2121894330705334559?a=7Fmj6Rd2v-lf_P_2zEE&s=09)
+  - Xtracticle: https://xtracticle.com/mapte_fireball/status/2121894330705334559/
+  - 状態: 処理済み
+- 受信: 2026-11-16 05:01 JST — [MiniMax H3-Image Character-Swap](https://x.com/SD_Tutorial/status/2121990972112515173?a=fFxzCgMHgPR4y3W5VaQ&s=09)
+  - Xtracticle: https://xtracticle.com/SD_Tutorial/status/2121990972112515173/
+  - 状態: 処理済み
 ## 処理ルール
 
 - 記事の要点、背景、関連する一次情報や追加情報、実用上の示唆をまとめます。
@@ -17,3 +21,5 @@
 - Pushbullet側にタイトルがない場合は、Xtracticleで取得した投稿内容からタイトルを付けます。本文を確認できない場合は推測せず「本文未取得」と記載します。
 - ページを読めない場合やURLが不足している場合は、推測せずその旨を報告します。
 - X以外に該当するテーマに関する記事があれば記事に追加してください。
+
+
