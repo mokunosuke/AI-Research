@@ -1,15 +1,24 @@
-"""Print X links received in Pushbullet yesterday (Asia/Tokyo), using stdlib only."""
+"""Print X links received in Pushbullet on a date in Asia/Tokyo, using stdlib only."""
 
+import argparse
 import json
 import os
 import sys
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, time, timedelta, timezone
+from datetime import date, datetime, time, timedelta, timezone
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--date",
+        type=date.fromisoformat,
+        help="Target date in Asia/Tokyo (YYYY-MM-DD); defaults to yesterday.",
+    )
+    args = parser.parse_args()
+
     token = os.environ.get("PUSHBULLET_ACCESS_TOKEN")
     if not token and os.name == "nt":
         try:
@@ -25,8 +34,8 @@ def main() -> int:
 
     # Japan does not use daylight saving time, so a fixed UTC+09:00 is sufficient.
     tz = timezone(timedelta(hours=9), name="Asia/Tokyo")
-    yesterday = datetime.now(tz).date() - timedelta(days=1)
-    start = datetime.combine(yesterday, time.min, tzinfo=tz)
+    target_day = args.date or (datetime.now(tz).date() - timedelta(days=1))
+    start = datetime.combine(target_day, time.min, tzinfo=tz)
     end = start + timedelta(days=1)
     start_ts = start.astimezone(timezone.utc).timestamp()
     end_ts = end.astimezone(timezone.utc).timestamp()
@@ -65,7 +74,7 @@ def main() -> int:
             break
 
     results.sort(reverse=True)
-    print(f"X links received on {yesterday.isoformat()} (Asia/Tokyo): {len(results)}")
+    print(f"X links received on {target_day.isoformat()} (Asia/Tokyo): {len(results)}")
     for created, title, url, body in results:
         local_time = datetime.fromtimestamp(created, tz).strftime("%H:%M")
         print(f"\n- {local_time} — {title or '(no title)'}")

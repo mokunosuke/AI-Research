@@ -2,6 +2,14 @@
 
 `References/Article_Links.md` に登録された記事・投稿URLを読み、内容の要約と関連情報の調査を行い、出典を確認できる新しいレポートとして `Reports` に保存する。
 
+## BitLockerの事前解除・作業後ロック
+
+- ロック中のBitLockerボリュームが原因で `CreateProcessSecurityEnvironment failed (HRESULT = 0x8007000F)` が発生した場合、Codexのサンドボックスからは解除コマンドも実行できない。ユーザーにWindows上で該当ボリュームを解除してもらってから作業を始める。
+- ドライブ文字の削除、フォーマット、暗号化解除は行わない。回復キーやパスワードを聞いたり、ファイルに保存したりしない。
+- 作業開始後、ユーザーが今回のために解除したボリュームのドライブ文字とロック状態を確認する。もともと解除済みだったボリュームは作業後もそのままにする。
+- レポートと受付ファイルを保存・検証した後、今回の作業のために解除したと確認できたボリュームだけを、`manage-bde -lock <ドライブ文字>:` で再ロックする。強制アンマウントのオプションは付けない。
+- 再ロックに失敗した場合、または対象ドライブを確実に識別できない場合は、無理に続行せず状態を報告する。再ロック前にすべての読み書きと検証を完了する。
+
 # Pushbulletからのリンク取得
 
 - レポート作成時は、Pushbullet受信履歴から前日（Asia/Tokyo）のX投稿・記事URLを取得する。Windows PowerShellでは $env:PYTHONIOENCODING='utf-8'; python A:\AI\Research\get_pushbullet_x_links.py を実行する。UTF-8指定によりWindows標準コードページでの表示エラーを防ぐ。このスクリプトは PUSHBULLET_ACCESS_TOKEN 環境変数を使い、前日分の受信時刻・タイトル・URLを出力する。

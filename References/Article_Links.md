@@ -4,13 +4,16 @@
 
 ## リンク一覧
 
-<!-- Pushbulletで2026-11-16（日本時間）に受信したXリンク。レポート反映済み。 -->
+<!-- 以下はPushbulletで2026-11-28（日本時間）に受信し、2026-11-29にレポート反映済み。 -->
 
-- 受信: 2026-11-16 05:17 JST — [MiniMax H3-Image GGUFとstable-diffusion.cpp](https://x.com/mapte_fireball/status/2121894330705334559?a=7Fmj6Rd2v-lf_P_2zEE&s=09)
-  - Xtracticle: https://xtracticle.com/mapte_fireball/status/2121894330705334559/
+- 受信: 2026-11-28 23:10 JST — [PIX-DT295(W)/DT195(W)対応とヌルパケット除去](https://x.com/Tori5ya/status/2126676506823016649?a=Z2eCoQcZNVYZBfN-b1o&s=09)
+  - Xtracticle: https://xtracticle.com/Tori5ya/status/2126676506823016649/
   - 状態: 処理済み
-- 受信: 2026-11-16 05:01 JST — [MiniMax H3-Image Character-Swap](https://x.com/SD_Tutorial/status/2121990972112515173?a=fFxzCgMHgPR4y3W5VaQ&s=09)
-  - Xtracticle: https://xtracticle.com/SD_Tutorial/status/2121990972112515173/
+- 受信: 2026-11-28 13:25 JST — [「違法に見えるが合法」と紹介されたGitHubリポジトリ10選](https://x.com/Liyana_Coder/status/2126351597748031554?a=2N2Y0dh93evrM7YK_CI&s=09)
+  - Xtracticle: https://xtracticle.com/Liyana_Coder/status/2126351597748031554/
+  - 状態: 処理済み
+- 受信: 2026-11-28 12:09 JST — [MiniMax H3 pi-H3で5秒動画を高速生成するComfyUI構成](https://x.com/sep_is_heim/status/2126441726504288596)
+  - Xtracticle: https://xtracticle.com/sep_is_heim/status/2126441726504288596/
   - 状態: 処理済み
 ## 処理ルール
 
